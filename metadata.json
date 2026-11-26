@@ -1,0 +1,6 @@
+{
+  "name": "Rent House",
+  "description": "Multi-role residential property rental marketplace with tenant search, landlord listings, visit scheduling, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
